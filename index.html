@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2>Task<span>Flow.</span></h2>
+            <p>Stay Organized. Stay Productive.</p>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h1>My Tasks</h1>
+            <p>Organize your day and achieve your goals.</p>
+        </section>
+
+        <!-- Task Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="pendingTasks">0</h2>
+                <p>Pending</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed</p>
+            </div>
+
+        </section>
+
+        <!-- Add Task Section -->
+        <section class="task-input-section">
+
+            <h2>Add a New Task</h2>
+
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    maxlength="150"
+                >
+
+                <button id="addTaskBtn">+ Add Task</button>
+            </div>
+
+        </section>
+
+        <!-- Task List Section -->
+        <section class="task-list-section">
+
+            <h2>My Task List</h2>
+
+            <div id="taskList">
+
+                <!-- Tasks will appear here dynamically -->
+
+            </div>
+
+            <p id="emptyMessage">
+                No tasks yet. Add your first task!
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 TaskFlow. Designed with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
